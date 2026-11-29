@@ -109,6 +109,7 @@ Tooling for parsing, organizing, viewing, and analyzing Solana data.
 | [Xray](https://github.com/helius-labs/xray) | A human-readable Solana transaction explorer powered by Helius |
 | [Carbon](https://github.com/sevenlabs-hq/carbon) | Indexing framework |
 | [Yellowstone Vixen](https://github.com/rpcpool/yellowstone-vixen) | Program parsing toolkit |
+| [Sage x402 MCP Gateway](https://github.com/mazhic87/sage-x402-mcp-tools) | Open-source Cloudflare Workers + Node.js MCP & x402 API gateway for Solana Jupiter quotes, SPL rug-guard audits, wallet portfolios, and USDC settlement (`https://sagex402.xyz/mcp`) |
 
 ## Wallets
 
