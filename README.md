@@ -163,3 +163,4 @@ Projects that don't cleanly fit an above category.
 | Name | Description |
 | --- | --- |
 | [Codama](https://github.com/codama-idl/codama) | Generate clients, CLIs, documentation and more from your Solana programs |
+| [Mind the Mint starter](https://github.com/egnaro9/mind-the-mint-starter) | Zero-dependency Python and TypeScript starter that gates a bot swap on a Solana token risk check |
