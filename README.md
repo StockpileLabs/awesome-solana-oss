@@ -109,6 +109,7 @@ Tooling for parsing, organizing, viewing, and analyzing Solana data.
 | [Xray](https://github.com/helius-labs/xray) | A human-readable Solana transaction explorer powered by Helius |
 | [Carbon](https://github.com/sevenlabs-hq/carbon) | Indexing framework |
 | [Yellowstone Vixen](https://github.com/rpcpool/yellowstone-vixen) | Program parsing toolkit |
+| [solana-wallet-tracker](https://github.com/edceds/solana-wallet-tracker) | Live buys and sells of any wallet on pump.fun, PumpSwap, LaunchLab, Raydium, Jupiter, Orca and Meteora from logsSubscribe; one file, no dependencies |
 
 ## Wallets
 
