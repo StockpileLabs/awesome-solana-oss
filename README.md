@@ -109,6 +109,7 @@ Tooling for parsing, organizing, viewing, and analyzing Solana data.
 | [Xray](https://github.com/helius-labs/xray) | A human-readable Solana transaction explorer powered by Helius |
 | [Carbon](https://github.com/sevenlabs-hq/carbon) | Indexing framework |
 | [Yellowstone Vixen](https://github.com/rpcpool/yellowstone-vixen) | Program parsing toolkit |
+| [Solana token safety dataset](https://github.com/qhuanwrites/solana-token-safety-dataset) | CC0 CSV snapshot of 628 Solana tokens: mint/freeze authority, holder concentration, Token-2022 extensions, 0-100 risk score |
 
 ## Wallets
 
