@@ -68,7 +68,6 @@ RPCs, indexers, geyser plugins, and other deployable infrastructure pieces.
 | [Yellowstone gRPC](https://github.com/rpcpool) | Triton's Dragon's Mouth Yellowstone gRPC service for high-performance Solana streaming |
 | [Metis Binary](https://github.com/jup-ag/metis-binary) | Self-hostable Jupiter Metis Swap API |
 | [TxTx](https://github.com/solana-foundation/txtx) | Terraform for web3 |
-| [Settle](https://github.com/qhuanwrites/settle) | Self-resolving prediction markets: each market is a JSON rule, each settlement carries the Solana slot, chain timestamp and a SHA-256 digest |
 
 ## DeFi
 
@@ -110,7 +109,6 @@ Tooling for parsing, organizing, viewing, and analyzing Solana data.
 | [Xray](https://github.com/helius-labs/xray) | A human-readable Solana transaction explorer powered by Helius |
 | [Carbon](https://github.com/sevenlabs-hq/carbon) | Indexing framework |
 | [Yellowstone Vixen](https://github.com/rpcpool/yellowstone-vixen) | Program parsing toolkit |
-| [Solana token safety dataset](https://github.com/qhuanwrites/solana-token-safety-dataset) | CC0 CSV snapshot of 628 Solana tokens: mint/freeze authority, holder concentration, Token-2022 extensions, 0-100 risk score |
 
 ## Wallets
 
