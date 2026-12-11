@@ -163,3 +163,4 @@ Projects that don't cleanly fit an above category.
 | Name | Description |
 | --- | --- |
 | [Codama](https://github.com/codama-idl/codama) | Generate clients, CLIs, documentation and more from your Solana programs |
+| [Solieum devnet examples](https://github.com/Solieum/solieum-examples) | web3.js examples for Solieum, a Solana-compatible layer-2 (SVM rollup) that settles to Solana |
