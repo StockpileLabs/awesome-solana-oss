@@ -109,6 +109,7 @@ Tooling for parsing, organizing, viewing, and analyzing Solana data.
 | [Xray](https://github.com/helius-labs/xray) | A human-readable Solana transaction explorer powered by Helius |
 | [Carbon](https://github.com/sevenlabs-hq/carbon) | Indexing framework |
 | [Yellowstone Vixen](https://github.com/rpcpool/yellowstone-vixen) | Program parsing toolkit |
+| [PoolScout](https://github.com/wadnm-wqg/poolscout) | Pool agent CLI that screens fresh Solana pools, flags traps, sizes exits, and cites a source for every number |
 
 ## Wallets
 
