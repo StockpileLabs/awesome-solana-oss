@@ -68,6 +68,8 @@ RPCs, indexers, geyser plugins, and other deployable infrastructure pieces.
 | [Yellowstone gRPC](https://github.com/rpcpool) | Triton's Dragon's Mouth Yellowstone gRPC service for high-performance Solana streaming |
 | [Metis Binary](https://github.com/jup-ag/metis-binary) | Self-hostable Jupiter Metis Swap API |
 | [TxTx](https://github.com/solana-foundation/txtx) | Terraform for web3 |
+| [Holosol IaaS](https://github.com/staccDOTsol/holosol-iaas) | MIT-licensed x402 v2 Solana + 13-chain EVM SuperRPC gateway (`holo-gw`), Zero-SDK `/x402/claim` plain URLs, and 10 Gbps compact snapshot server |
+| [Holosol Adapters](https://github.com/staccDOTsol/holosol-adapters) | MIT-licensed drop-in Solana/EVM SDK adapters (Anchor, solana-py, LangChain, ElizaOS, Solana Agent Kit, MCP) for x402 v2 pay-per-call RPC |
 
 ## DeFi
 
