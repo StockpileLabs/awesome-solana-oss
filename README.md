@@ -163,3 +163,4 @@ Projects that don't cleanly fit an above category.
 | Name | Description |
 | --- | --- |
 | [Codama](https://github.com/codama-idl/codama) | Generate clients, CLIs, documentation and more from your Solana programs |
+| [ValkNet](https://github.com/ekzege-tech/valknet) | Open-source browser messenger and wallet on Solana devnet: hybrid X25519 + ML-KEM-768 encrypted chat and Token-2022 stealth transfers (public devnet alpha, not audited) |
