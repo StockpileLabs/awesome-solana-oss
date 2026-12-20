@@ -109,6 +109,7 @@ Tooling for parsing, organizing, viewing, and analyzing Solana data.
 | [Xray](https://github.com/helius-labs/xray) | A human-readable Solana transaction explorer powered by Helius |
 | [Carbon](https://github.com/sevenlabs-hq/carbon) | Indexing framework |
 | [Yellowstone Vixen](https://github.com/rpcpool/yellowstone-vixen) | Program parsing toolkit |
+| [Jupiter USDC Price Alerts](https://github.com/Nicxx2/jupiter-usdc-price-alerts) | Monitor Jupiter buy and sell quotes for a chosen USDC amount, track price impact and set alerts for Solana tokens |
 
 ## Wallets
 
