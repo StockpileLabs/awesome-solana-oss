@@ -109,6 +109,7 @@ Tooling for parsing, organizing, viewing, and analyzing Solana data.
 | [Xray](https://github.com/helius-labs/xray) | A human-readable Solana transaction explorer powered by Helius |
 | [Carbon](https://github.com/sevenlabs-hq/carbon) | Indexing framework |
 | [Yellowstone Vixen](https://github.com/rpcpool/yellowstone-vixen) | Program parsing toolkit |
+| [blockchain-compression](https://github.com/cryptuon/blockchain-compression) | Rust library for lossless compression of Solana block and transaction data, with Zstandard presets for archival and indexing |
 
 ## Wallets
 
