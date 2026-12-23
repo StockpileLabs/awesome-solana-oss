@@ -68,6 +68,7 @@ RPCs, indexers, geyser plugins, and other deployable infrastructure pieces.
 | [Yellowstone gRPC](https://github.com/rpcpool) | Triton's Dragon's Mouth Yellowstone gRPC service for high-performance Solana streaming |
 | [Metis Binary](https://github.com/jup-ag/metis-binary) | Self-hostable Jupiter Metis Swap API |
 | [TxTx](https://github.com/solana-foundation/txtx) | Terraform for web3 |
+| [sol-fastlane](https://github.com/onlybugs05/sol-fastlane-rs) | Drop-in Rust HTTP/WebSocket RPC failover proxy with singleflight caching, 429 circuit breakers, and WS subscription replay |
 
 ## DeFi
 
