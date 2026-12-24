@@ -138,6 +138,7 @@ Cryptographic primitives and verification libraries.
 | --- | --- |
 | [brine-ed25519](https://github.com/zfedoran/brine-ed25519) | Ed25519 signature verification for Solana programs |
 | [solana-winternitz](https://github.com/deanmlittle/solana-winternitz) | Solana-centric implementation of the Winternitz One-Time Signature (WOTS) scheme |
+| [QubitStead Policy-Vault](https://github.com/Nagesy7/qubitstead-policy-vault) | Rust sBPF vault program verifying WOTS+ one-time signatures under a Merkle root on-chain, with delegate spend caps (Solana devnet, unaudited) |
 
 ## Security & Reverse Engineering
 
