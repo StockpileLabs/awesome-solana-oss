@@ -129,6 +129,7 @@ Tooling for building Solana integrations into web-based applications.
 | [Web3.js](https://github.com/blueshift-gg/solana-web3.js) | Updated version of Web3.js built on Kit |
 | [Gill](https://github.com/gillsdk/gill) | Client library for interacting with Solana |
 | [Wallet Adapter](https://github.com/anza-xyz/wallet-adapter) | TypeScript wallet adapters and components for Solana applications |
+| [Jupiter Swap Referral Kit](https://github.com/XYZyrAI/jupiter-swap-referral-kit) | Zero-dependency Jupiter Swap V2 and Plugin referral fee kit, SIMD-0437 rent dry-run CLI, and serverless proxy |
 
 ## Cryptography
 
