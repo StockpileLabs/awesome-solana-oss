@@ -75,6 +75,7 @@ Decentralized finance protocols.
 
 | Name | Description |
 | --- | --- |
+| [perp-dex-analytics-toolkit](https://github.com/sdsaw3/perp-dex-analytics-toolkit) | Zero-dependency Python CLI and library for Solana perp DEX analytics (Imperial Legatus points model, 29-venue funding scanner, 24/7 stock perps, execution CPM) |
 | [Whirlpools](https://github.com/orca-so/whirlpools) | Open source concentrated liquidity AMM contract on Solana |
 | [Raydium CLMM](https://github.com/raydium-io/raydium-clmm) | Open-Source Concentrated Liquidity Market Maker |
 | [Kamino Lend](https://github.com/Kamino-Finance/klend) | An open source software, for a lending protocol smart contract for the Solana blockchain |
