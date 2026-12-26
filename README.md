@@ -68,6 +68,7 @@ RPCs, indexers, geyser plugins, and other deployable infrastructure pieces.
 | [Yellowstone gRPC](https://github.com/rpcpool) | Triton's Dragon's Mouth Yellowstone gRPC service for high-performance Solana streaming |
 | [Metis Binary](https://github.com/jup-ag/metis-binary) | Self-hostable Jupiter Metis Swap API |
 | [TxTx](https://github.com/solana-foundation/txtx) | Terraform for web3 |
+| [rpc-wss-latency-bench](https://github.com/FRBLabs/rpc-wss-latency-bench) | Zero-dependency MIT-licensed Node.js CLI to measure Solana Jito Block Engine regional cold vs. reused socket latency and EVM RPC/WSS overhead |
 
 ## DeFi
 
