@@ -58,6 +58,7 @@ Tooling for building, testing, and benchmarking Solana programs.
 | [sbpf-linker](https://github.com/blueshift-gg/sbpf-linker) | An upstream BPF linker for SBPF V0 programs |
 | [Seashell](https://github.com/soundsonacid/seashell) | Reproducible SVM testing with mainnet state |
 | [solana-verifiable-build](https://github.com/solana-foundation/solana-verifiable-build) | CLI tool for deterministically building and verifying executable against on-chain programs or buffer accounts |
+| [Meridian](https://github.com/meridian-network-33/meridian) | Receipt for a deployed Solana program: binds program ID, ELF hash, upgrade authority and checked invariants, goes stale on upgrade; Lean 4 models, not an audit |
 
 ## Infrastructure
 
