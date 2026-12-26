@@ -163,3 +163,4 @@ Projects that don't cleanly fit an above category.
 | Name | Description |
 | --- | --- |
 | [Codama](https://github.com/codama-idl/codama) | Generate clients, CLIs, documentation and more from your Solana programs |
+| [solana-jupiter-grid-bot](https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot) | MIT-licensed Solana grid trading bot starter for Jupiter-routed grids, paper by default, with offline grid calculators and OpenGrid MCP examples |
