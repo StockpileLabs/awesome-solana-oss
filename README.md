@@ -163,3 +163,4 @@ Projects that don't cleanly fit an above category.
 | Name | Description |
 | --- | --- |
 | [Codama](https://github.com/codama-idl/codama) | Generate clients, CLIs, documentation and more from your Solana programs |
+| [Sato Agent](https://github.com/satohubai/sato-agent) | Turns CLI or MCP agents into onchain agents for Solana swaps, Solana Pay and x402 payments within owner-set limits. |
