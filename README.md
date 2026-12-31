@@ -163,3 +163,4 @@ Projects that don't cleanly fit an above category.
 | Name | Description |
 | --- | --- |
 | [Codama](https://github.com/codama-idl/codama) | Generate clients, CLIs, documentation and more from your Solana programs |
+| [x402-agnm](https://github.com/chillbillumbria/x402-agnm) | Open spec and TypeScript/Python reference code for a non-custodial AGNM-on-Solana x402 payment scheme |
