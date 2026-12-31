@@ -163,3 +163,4 @@ Projects that don't cleanly fit an above category.
 | Name | Description |
 | --- | --- |
 | [Codama](https://github.com/codama-idl/codama) | Generate clients, CLIs, documentation and more from your Solana programs |
+| [Solar Sweep](https://github.com/solburainfo/solar-sweep) | Non-custodial Solana rent cleaner (SPL/Token-2022 withheld-fee harvest, Metaplex NFTs, empty OpenOrders), SPL approval revoker, and stateless 0-SOL gasless relayer with zero custom contracts |
